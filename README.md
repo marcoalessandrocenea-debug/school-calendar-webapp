@@ -1,2 +1,2 @@
 # school-calendar-webapp
-«Web app calendario per le circolari scolastiche».
+Web app calendario per le circolari scolastiche.
