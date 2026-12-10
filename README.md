@@ -24,4 +24,4 @@ In sviluppo. Al momento è completata la fase di progettazione.
 
 ## Autore
 
-[Marco Alessandro Cenea] - Classe [5I] - Istituto "Belluzzi da Vinci"
+Marco Alessandro Cenea - Classe 5I - Istituto "Belluzzi da Vinci"
