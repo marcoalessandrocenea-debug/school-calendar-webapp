@@ -1,4 +1,5 @@
 # School Calendar WebApp
+sito: https://school-calendar-webapp-74e3.vercel.app
 
 Web app con calendario per l'Istituto "Belluzzi da Vinci". Permette di caricare le circolari scolastiche (PDF e Word), trovare in automatico date e orari e salvarli in un calendario consultabile anche offline.
 
@@ -20,8 +21,7 @@ HTML, CSS, JavaScript, pdf.js, mammoth.js
 
 ## Stato del progetto
 
-In sviluppo. Al momento è completata la fase di progettazione.
-
+Prototipo funzionante (Scadenza 1): calendario con gestione degli eventi, caricamento di circolari PDF, Word e testo, ricerca automatica di date e orari.
 ## Autore
 
 Marco Alessandro Cenea - Classe 5I - Istituto "Belluzzi da Vinci"
