@@ -1,12 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>School Calendar</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14406b">
+<title>Calendario circolari – Belluzzi da Vinci</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>School Calendar WebApp</h1>
-  <p>Progetto in costruzione.</p>
+<header>
+  <h1>Calendario circolari</h1>
+  <label class="btn">Carica circolare<input type="file" id="file" accept=".pdf,.docx,.txt" hidden></label>
+  <button id="nuovo">Nuovo evento</button>
+</header>
+<main>
+  <details><summary>Incolla il testo di un’e-mail</summary>
+    <textarea id="testo" rows="5"></textarea><button id="analizza">Cerca eventi</button>
+  </details>
+  <p id="stato" role="status"></p>
+  <section id="proposte" hidden>
+    <h2>Controlla gli eventi trovati</h2>
+    <div id="lista"></div>
+    <button id="salva">Salva i selezionati</button> <button id="annulla">Annulla</button>
+  </section>
+  <nav><button id="prima" aria-label="Mese precedente">‹</button><h2 id="mese"></h2><button id="dopo" aria-label="Mese successivo">›</button></nav>
+  <div id="griglia"></div>
+</main>
+<dialog id="dialogo">
+  <form method="dialog" id="modulo">
+    <label>Titolo<input name="titolo" required></label>
+    <label>Data<input name="data" type="date" required></label>
+    <label>Inizio<input name="inizio" type="time"></label>
+    <label>Fine<input name="fine" type="time"></label>
+    <label>Luogo<input name="luogo"></label>
+    <label>Categoria<input name="categoria"></label>
+    <label>Classi<input name="classi"></label>
+    <p id="origine"></p>
+    <button value="salva">Salva evento</button>
+    <button value="elimina" id="elimina" formnovalidate>Elimina</button>
+    <button value="chiudi" formnovalidate>Chiudi</button>
+  </form>
+</dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
+<script src="js/cerca-eventi.js"></script>
+<script src="js/lettura-file.js"></script>
+<script src="js/calendario.js"></script>
 </body>
 </html>
